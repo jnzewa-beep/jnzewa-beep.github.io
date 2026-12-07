@@ -1,0 +1,65 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>El Buen Gusto · borrador</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet"><style>
+:root{--blue:#1d4fa0;--ink:#111;--paper:#f3eee2;--rule:#e1e1e1;--mute:#5c5c5c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:var(--ink);font:17px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.panel{background:var(--blue);color:#fff;padding:26px 18px 20px}
+.name{font-family:'Alfa Slab One',serif;font-size:15vw;line-height:.95}
+.foods{font-weight:700;letter-spacing:.05em;font-size:15px;margin-top:12px;opacity:.95}
+.draft a{color:inherit}.draft{font-size:13px;color:var(--mute);padding:9px 18px;border-bottom:1px solid var(--rule)}
+.status{display:block;font-weight:700;font-size:19px;padding:14px 18px 2px}.status.on{color:#0b7a2a}.status.off{color:#b3261e}
+.lines{padding:4px 18px 18px}
+.lines a{display:block;color:var(--ink);font-size:22px;font-weight:700;padding:6px 0;text-decoration:underline;text-underline-offset:4px}
+.lines a.addr{font-size:17px;font-weight:600}.lines p{color:var(--mute);font-size:15px}
+.strip{background:var(--blue);color:#fff;font-family:'Alfa Slab One',serif;font-size:22px;padding:8px 18px;margin-top:6px}
+.pup{padding:14px 18px 16px;border-bottom:1px solid var(--rule)}
+.pup .lead{font-family:'Alfa Slab One',serif;font-size:19px;color:var(--blue)}
+.pup ul{list-style:none;margin-top:6px}.pup li{font-size:21px;font-weight:700;padding:3px 0}
+.pup li small{font-weight:400;color:var(--mute);font-size:15px}
+.row{padding:11px 18px;border-bottom:1px solid var(--rule)}
+.row span{display:block;font-weight:700;font-size:19px}.row small{color:var(--mute);font-size:14px}
+.note{padding:12px 18px;color:var(--mute);font-size:15px}
+.hours{background:var(--paper);margin-top:18px;padding:16px 18px}
+.hours h2{font-family:'Alfa Slab One',serif;font-size:20px;color:var(--blue);margin-bottom:6px}
+.hours div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #e3dccb}
+.hours div.today{font-weight:800}
+.rate{padding:14px 18px;font-size:16px}
+footer{font-size:13px;color:var(--mute);padding:6px 18px 40px}
+@media(min-width:640px){.name{font-size:84px}body{max-width:640px;margin:0 auto}}
+
+.status.on,.status.off{color:inherit}</style></head><body>
+<div class="panel"><div class="name">El Buen<br>Gusto</div><div class="foods">PUPUSAS · PANES CON POLLO · MARISCADA</div></div>
+<div class="draft">Borrador hecho para El Buen Gusto por Cenk Şahin. No es el sitio oficial. ¿Le gusta? Escríbame: <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a></div>
+<span id="status" class="status"></span>
+<div class="lines"><a href="tel:+15122378310">(512) 237-8310</a>
+<a class="addr" href="https://www.google.com/maps/search/?api=1&query=5500+S+1st+St+Austin+TX">5500 S 1st St →</a>
+<p>Lunes a viernes, 11 a 7 · Mon–Fri, 11 AM–7 PM</p></div>
+<div class="pup"><div class="lead">PUPUSAS DE:</div><ul>
+<li>revueltas</li><li>chicharrón con queso</li><li>chicharrón</li><li>queso</li><li>loroco con queso <small>· loroco & cheese</small></li></ul></div>
+<div class="strip">Platos</div>
+<div class="row"><span>Panes con pollo</span><small>Salvadoran chicken sandwich</small></div><div class="row"><span>Flautas de pollo</span></div><div class="row"><span>Tacos de pastor y asada</span></div><div class="row"><span>Quesadilla de camarón</span><small>shrimp quesadilla</small></div><div class="row"><span>Desayuno de huevos picados</span></div>
+<div class="strip">Sopas y mariscos</div>
+<div class="row"><span>Mariscada</span></div><div class="row"><span>Sopa de mariscos</span><small>seafood soup</small></div>
+<div class="strip">Para acompañar</div>
+<div class="row"><span>Empanadas de plátano</span></div><div class="row"><span>Yuca frita</span></div><div class="row"><span>Plátanos fritos</span></div><div class="row"><span>Papas fritas</span></div>
+<div class="strip">Bebidas</div>
+<div class="row"><span>Ensalada de frutas</span><small>fruit drink</small></div><div class="row"><span>Salpicón</span></div>
+<p class="note">Precios en la ventana · Prices at the window.</p>
+<div class="hours"><h2>Horario</h2><div data-day="0"><span>Lunes</span><span>11 AM – 7 PM</span></div><div data-day="1"><span>Martes</span><span>11 AM – 7 PM</span></div><div data-day="2"><span>Miércoles</span><span>11 AM – 7 PM</span></div><div data-day="3"><span>Jueves</span><span>11 AM – 7 PM</span></div><div data-day="4"><span>Viernes</span><span>11 AM – 7 PM</span></div><div data-day="5"><span>Sábado</span><span>cerrado</span></div><div data-day="6"><span>Domingo</span><span>cerrado</span></div></div>
+<p class="rate">5.0 en Google, 223 reseñas.</p>
+<footer>El Buen Gusto · 5500 S 1st St, Austin TX 78745 · (512) 237-8310<br>Draft made for El Buen Gusto by Cenk Şahin · <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a>. Not the official site.</footer>
+<script>
+(function(){var H=[[[660, 1140]], [[660, 1140]], [[660, 1140]], [[660, 1140]], [[660, 1140]], [], []],L={"open": "Abierto ahora, hasta las", "closed": "Abre a las", "tomorrow": "ma\u00f1ana", "days": ["lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bado", "domingo"]};
+function now(){var s=new Date().toLocaleString('en-US',{timeZone:'America/Chicago'});return new Date(s)}
+function fmt(m){m%=1440;var h=Math.floor(m/60),mi=m%60,ap=h<12?'AM':'PM';h=h%12||12;return h+(mi?':'+(mi<10?'0':'')+mi:'')+' '+ap}
+var d=now(),wd=(d.getDay()+6)%7,m=d.getHours()*60+d.getMinutes(),open=null;
+(H[wd]||[]).forEach(function(r){if(m>=r[0]&&m<r[1])open=r[1]});
+var y=(wd+6)%7;(H[y]||[]).forEach(function(r){if(r[1]>1440&&m<r[1]-1440)open=r[1]});
+var el=document.getElementById('status');
+if(open!==null){el.textContent=L.open+' '+fmt(open);el.className='status on'}
+else{var nx=null,day=0;for(var k=0;k<8&&nx===null;k++){var dd=(wd+k)%7;(H[dd]||[]).some(function(r){if(k>0||r[0]>m){nx=r[0];day=k;return true}})}
+el.textContent=L.closed+' '+(nx===null?'':fmt(nx)+(day===0?'':day===1?' '+L.tomorrow:' '+L.days[(wd+day)%7]));el.className='status off'}
+var rows=document.querySelectorAll('[data-day]');rows.forEach(function(r){if(+r.dataset.day===wd)r.classList.add('today')});
+})();</script></body></html>
