@@ -1,0 +1,41 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Taqueria el Picante · draft</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;margin:0;padding:0}body{font:17px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.draft{font-size:13px}.draft a,footer a{color:inherit}.status{display:block;font-weight:700;font-size:19px}
+table{width:100%;border-collapse:collapse}td{padding:9px 0}td+td{text-align:right}tr.today td{font-weight:800}
+footer{font-size:13px;padding:10px 18px 40px}.px{padding-left:18px;padding-right:18px}
+a.tel{display:inline-block;font-size:23px;font-weight:800;color:inherit;text-underline-offset:4px}
+a.addr{display:inline-block;font-weight:600;color:inherit;text-underline-offset:4px}
+@media(min-width:640px){body{max-width:640px;margin:0 auto}}body{background:#fff;color:#111}
+.board{background:#0d5c3a;color:#fff;padding:22px 18px 18px}.board .k{font-weight:700;letter-spacing:.12em;font-size:13px;opacity:.85}
+.board h1{font-family:'Archivo Black',sans-serif;font-size:14vw;line-height:.95;margin-top:6px}
+.board .lead{font-family:'Archivo Black',sans-serif;font-size:22px;margin-top:14px;border-top:3px solid #fff;padding-top:10px}
+.draft{color:#555;padding:9px 18px;border-bottom:1px solid #ddd}
+.status{padding:14px 18px 0}.contact{padding:6px 18px 16px}.contact p{margin-top:6px;color:#444}
+h2{font-family:'Archivo Black',sans-serif;font-size:20px;color:#0d5c3a;padding:16px 18px 4px;border-bottom:3px solid #0d5c3a;margin:0 18px;padding-left:0}
+.it{padding:11px 18px;border-bottom:1px solid #e5e5e5;font-size:19px;font-weight:700}.it small{display:block;font-weight:400;color:#666;font-size:14px}
+.note{padding:12px 18px;color:#555;font-size:15px}.hours{padding:6px 18px}.hours td{border-bottom:1px solid #e5e5e5}
+@media(min-width:640px){.board h1{font-size:86px}}
+.status.on,.status.off{color:inherit}</style></head><body>
+<div class="board"><div class="k">TAQUERÍA · AIRPORT BLVD</div><h1>El Picante</h1><div class="lead">Tortillas hechas a mano</div></div>
+<div class="draft">Borrador hecho para Taqueria el Picante por Cenk Şahin. No es el sitio oficial. ¿Le gusta? Escríbame: <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a></div>
+<span id="status" class="status"></span>
+<div class="contact"><a class="tel" href="tel:+15129677902">(512) 967-7902</a><p><a class="addr" href="https://www.google.com/maps/search/?api=1&query=3839+Airport+Blvd%2C+Austin%2C+TX+78722">3839 Airport Blvd →</a></p><p>Lunes a sábado, 6 a 6 · Mon–Sat 6 AM–6 PM</p></div>
+<h2>Tacos</h2><div class="it">Campechanos<small>beef & pork mix</small></div><div class="it">Chorizo con huevo<small>chorizo & egg tacos, with salsa</small></div>
+<h2>Platillos</h2><div class="it">Platillos de barbacoa</div><div class="it">Quesadilla</div><div class="it">Burrito de chorizo</div><div class="it">Gorditas</div><div class="it">Tortas</div>
+<p class="note">Precios en la ventana · Prices at the window.</p>
+<div class="hours"><table><tr data-day="0"><td>Lunes</td><td>6 AM – 6 PM</td></tr><tr data-day="1"><td>Martes</td><td>6 AM – 6 PM</td></tr><tr data-day="2"><td>Miércoles</td><td>6 AM – 6 PM</td></tr><tr data-day="3"><td>Jueves</td><td>6 AM – 6 PM</td></tr><tr data-day="4"><td>Viernes</td><td>6 AM – 6 PM</td></tr><tr data-day="5"><td>Sábado</td><td>6 AM – 6 PM</td></tr><tr data-day="6"><td>Domingo</td><td>cerrado</td></tr></table></div>
+<p class="note">4.6 en Google, 122 reseñas.</p><footer>Taqueria el Picante · 3839 Airport Blvd, Austin, TX 78722 · (512) 967-7902<br>Draft made for Taqueria el Picante by Cenk Şahin · <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a>. Not the official site.</footer><script>
+(function(){var H=[[[360, 1080]], [[360, 1080]], [[360, 1080]], [[360, 1080]], [[360, 1080]], [[360, 1080]], []],L={"open": "Abierto ahora, hasta las", "closed": "Abre a las", "tomorrow": "ma\u00f1ana", "days": ["lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bado", "domingo"]};
+function now(){var s=new Date().toLocaleString('en-US',{timeZone:'America/Chicago'});return new Date(s)}
+function fmt(m){m%=1440;var h=Math.floor(m/60),mi=m%60,ap=h<12?'AM':'PM';h=h%12||12;return h+(mi?':'+(mi<10?'0':'')+mi:'')+' '+ap}
+var d=now(),wd=(d.getDay()+6)%7,m=d.getHours()*60+d.getMinutes(),open=null;
+(H[wd]||[]).forEach(function(r){if(m>=r[0]&&m<r[1])open=r[1]});
+var y=(wd+6)%7;(H[y]||[]).forEach(function(r){if(r[1]>1440&&m<r[1]-1440)open=r[1]});
+var el=document.getElementById('status');
+if(open!==null){el.textContent=L.open+' '+fmt(open);el.className='status on'}
+else{var nx=null,day=0;for(var k=0;k<8&&nx===null;k++){var dd=(wd+k)%7;(H[dd]||[]).some(function(r){if(k>0||r[0]>m){nx=r[0];day=k;return true}})}
+el.textContent=L.closed+' '+(nx===null?'':fmt(nx)+(day===0?'':day===1?' '+L.tomorrow:' '+L.days[(wd+day)%7]));el.className='status off'}
+var rows=document.querySelectorAll('[data-day]');rows.forEach(function(r){if(+r.dataset.day===wd)r.classList.add('today')});
+})();</script></body></html>

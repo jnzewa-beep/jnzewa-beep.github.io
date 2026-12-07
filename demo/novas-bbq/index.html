@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Novas Tex-Mex Fusion BBQ · draft</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Ultra&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;margin:0;padding:0}body{font:17px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.draft{font-size:13px}.draft a,footer a{color:inherit}.status{display:block;font-weight:700;font-size:19px}
+table{width:100%;border-collapse:collapse}td{padding:9px 0}td+td{text-align:right}tr.today td{font-weight:800}
+footer{font-size:13px;padding:10px 18px 40px}.px{padding-left:18px;padding-right:18px}
+a.tel{display:inline-block;font-size:23px;font-weight:800;color:inherit;text-underline-offset:4px}
+a.addr{display:inline-block;font-weight:600;color:inherit;text-underline-offset:4px}
+@media(min-width:640px){body{max-width:640px;margin:0 auto}}body{background:#d9bf93;color:#1b1209}
+.top{padding:24px 18px 10px}.top h1{font-family:Ultra,serif;font-size:15vw;line-height:.9}.top .sub{font-family:Ultra,serif;font-size:19px;margin-top:6px}
+.stamp{display:inline-block;margin:10px 18px 0;border:3px solid #a3201b;color:#a3201b;font-weight:800;letter-spacing:.08em;padding:4px 10px;font-size:14px}
+.draft{color:#4a3a28;padding:10px 18px}.status{padding:6px 18px 0}.contact{padding:6px 18px 14px}.contact p{margin-top:6px}
+.paper{background:#ead6b0;margin:6px 0;padding:6px 0}
+h2{font-family:Ultra,serif;font-size:22px;padding:12px 18px 4px}
+.it{padding:10px 18px;border-bottom:1px dashed #9c8461;font-size:19px;font-weight:700}
+.note{padding:12px 18px;color:#4a3a28;font-size:15px}.hours{padding:4px 18px}.hours td{border-bottom:1px dashed #9c8461}
+@media(min-width:640px){.top h1{font-size:92px}}
+.status.on,.status.off{color:inherit}</style></head><body>
+<div class="top"><h1>NOVAS</h1><div class="sub">Tex-Mex Fusion BBQ</div></div>
+<span class="stamp">DEL VALLE · FM 812</span>
+<div class="draft">Draft site made for Novas Tex-Mex Fusion BBQ by Cenk Şahin. Not the official site. Like it? <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a></div>
+<span id="status" class="status"></span>
+<div class="contact"><a class="tel" href="tel:+15129954657">(512) 995-4657</a><p><a class="addr" href="https://www.google.com/maps/search/?api=1&query=13000+FM+812%2C+Del+Valle%2C+TX+78617">13000 FM 812, Del Valle →</a></p></div>
+<div class="paper"><h2>Off the pit</h2>
+<div class="it">Ribs, brisket & potato salad</div><div class="it">Brisket sandwich & potato salad</div><div class="it">Chopped brisket sandwich</div><div class="it">Loaded baked potato with brisket</div>
+<h2>Fusion</h2><div class="it">Chopped brisket Doritos nachos</div><div class="it">Loaded fries</div>
+<h2>Drinks</h2><div class="it">Lemonade</div><div class="it">Juice</div></div>
+<p class="note">Prices at the window.</p>
+<div class="hours"><table><tr data-day="0"><td>Monday</td><td>6 AM – 6:30 PM</td></tr><tr data-day="1"><td>Tuesday</td><td>6 AM – 6:30 PM</td></tr><tr data-day="2"><td>Wednesday</td><td>6 AM – 6:30 PM</td></tr><tr data-day="3"><td>Thursday</td><td>6 AM – 9 PM</td></tr><tr data-day="4"><td>Friday</td><td>6 AM – 10 PM</td></tr><tr data-day="5"><td>Saturday</td><td>6 AM – 10:30 PM</td></tr><tr data-day="6"><td>Sunday</td><td>Closed</td></tr></table></div>
+<p class="note">4.8 on Google, 111 reviews.</p><footer>Novas Tex-Mex Fusion BBQ · 13000 FM 812, Del Valle, TX 78617 · (512) 995-4657<br>Draft made for Novas Tex-Mex Fusion BBQ by Cenk Şahin · <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a>. Not the official site.</footer><script>
+(function(){var H=[[[360, 1110]], [[360, 1110]], [[360, 1110]], [[360, 1260]], [[360, 1320]], [[360, 1350]], []],L={"open": "Open now, until", "closed": "Opens", "tomorrow": "tomorrow", "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]};
+function now(){var s=new Date().toLocaleString('en-US',{timeZone:'America/Chicago'});return new Date(s)}
+function fmt(m){m%=1440;var h=Math.floor(m/60),mi=m%60,ap=h<12?'AM':'PM';h=h%12||12;return h+(mi?':'+(mi<10?'0':'')+mi:'')+' '+ap}
+var d=now(),wd=(d.getDay()+6)%7,m=d.getHours()*60+d.getMinutes(),open=null;
+(H[wd]||[]).forEach(function(r){if(m>=r[0]&&m<r[1])open=r[1]});
+var y=(wd+6)%7;(H[y]||[]).forEach(function(r){if(r[1]>1440&&m<r[1]-1440)open=r[1]});
+var el=document.getElementById('status');
+if(open!==null){el.textContent=L.open+' '+fmt(open);el.className='status on'}
+else{var nx=null,day=0;for(var k=0;k<8&&nx===null;k++){var dd=(wd+k)%7;(H[dd]||[]).some(function(r){if(k>0||r[0]>m){nx=r[0];day=k;return true}})}
+el.textContent=L.closed+' '+(nx===null?'':fmt(nx)+(day===0?'':day===1?' '+L.tomorrow:' '+L.days[(wd+day)%7]));el.className='status off'}
+var rows=document.querySelectorAll('[data-day]');rows.forEach(function(r){if(+r.dataset.day===wd)r.classList.add('today')});
+})();</script></body></html>

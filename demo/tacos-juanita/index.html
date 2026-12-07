@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Tacos Juanita · draft</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;margin:0;padding:0}body{font:17px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.draft{font-size:13px}.draft a,footer a{color:inherit}.status{display:block;font-weight:700;font-size:19px}
+table{width:100%;border-collapse:collapse}td{padding:9px 0}td+td{text-align:right}tr.today td{font-weight:800}
+footer{font-size:13px;padding:10px 18px 40px}.px{padding-left:18px;padding-right:18px}
+a.tel{display:inline-block;font-size:23px;font-weight:800;color:inherit;text-underline-offset:4px}
+a.addr{display:inline-block;font-weight:600;color:inherit;text-underline-offset:4px}
+@media(min-width:640px){body{max-width:640px;margin:0 auto}}body{background:#111;color:#f3eee4}
+.top{padding:22px 18px 8px}.top h1{font-family:'League Gothic',sans-serif;font-size:30vw;line-height:.8;color:#ffcf33;text-transform:uppercase}
+.where{font-family:'League Gothic',sans-serif;font-size:30px;letter-spacing:.02em;padding:2px 18px 10px;text-transform:uppercase}
+.draft{color:#a59f94;padding:9px 18px;border-top:1px solid #333;border-bottom:1px solid #333}
+.status{padding:14px 18px 0;color:#ffcf33}.contact{padding:6px 18px 14px}.contact p{margin-top:6px}
+.hours{padding:4px 18px 10px}.hours td{border-bottom:1px solid #333;font-size:18px}
+h2{font-family:'League Gothic',sans-serif;font-size:34px;color:#111;background:#ffcf33;padding:2px 18px;margin-top:14px;text-transform:uppercase}
+.it{padding:11px 18px;border-bottom:1px solid #333;font-size:19px;font-weight:700}
+.note{padding:12px 18px;color:#a59f94;font-size:15px}
+@media(min-width:640px){.top h1{font-size:180px}}
+.status.on,.status.off{color:inherit}</style></head><body>
+<div class="top"><h1>Tacos<br>Juanita</h1></div><div class="where">Inside La Perla · 1512 E 6th St</div>
+<div class="draft">Draft site made for Tacos Juanita by Cenk Şahin. Not the official site. Like it? <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a></div>
+<span id="status" class="status"></span>
+<div class="contact"><a class="tel" href="tel:+15122908348">(512) 290-8348</a><p><a class="addr" href="https://www.google.com/maps/search/?api=1&query=1512+E+6th+St%2C+Austin%2C+TX+78702">1512 E 6th St, at La Perla →</a></p></div>
+<div class="hours"><table><tr data-day="0"><td>Monday</td><td>9 AM – 12 AM</td></tr><tr data-day="1"><td>Tuesday</td><td>9 AM – 3 PM</td></tr><tr data-day="2"><td>Wednesday</td><td>9 AM – 12 AM</td></tr><tr data-day="3"><td>Thursday</td><td>9 AM – 12 AM</td></tr><tr data-day="4"><td>Friday</td><td>9 AM – 3 AM</td></tr><tr data-day="5"><td>Saturday</td><td>3 PM – 3 AM</td></tr><tr data-day="6"><td>Sunday</td><td>3 – 10 PM</td></tr></table></div>
+<h2>Tacos & more</h2><div class="it">Carnitas</div><div class="it">Four mini tacos</div><div class="it">Chicken gordita</div><div class="it">Pastor quesadilla</div><div class="it">Steak & cheese quesadilla</div>
+<h2>Burritos</h2><div class="it">California burrito, pastor</div><div class="it">Regular burrito, beef</div>
+<h2>Sides</h2><div class="it">Loaded steak nachos</div><div class="it">Seasoned french fries</div>
+<p class="note">Prices at the window. 4.4 on Google, 144 reviews.</p><footer>Tacos Juanita · 1512 E 6th St, Austin, TX 78702 · (512) 290-8348<br>Draft made for Tacos Juanita by Cenk Şahin · <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a>. Not the official site.</footer><script>
+(function(){var H=[[[540, 1440]], [[540, 900]], [[540, 1440]], [[540, 1440]], [[540, 1620]], [[900, 1620]], [[900, 1320]]],L={"open": "Open now, until", "closed": "Opens", "tomorrow": "tomorrow", "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]};
+function now(){var s=new Date().toLocaleString('en-US',{timeZone:'America/Chicago'});return new Date(s)}
+function fmt(m){m%=1440;var h=Math.floor(m/60),mi=m%60,ap=h<12?'AM':'PM';h=h%12||12;return h+(mi?':'+(mi<10?'0':'')+mi:'')+' '+ap}
+var d=now(),wd=(d.getDay()+6)%7,m=d.getHours()*60+d.getMinutes(),open=null;
+(H[wd]||[]).forEach(function(r){if(m>=r[0]&&m<r[1])open=r[1]});
+var y=(wd+6)%7;(H[y]||[]).forEach(function(r){if(r[1]>1440&&m<r[1]-1440)open=r[1]});
+var el=document.getElementById('status');
+if(open!==null){el.textContent=L.open+' '+fmt(open);el.className='status on'}
+else{var nx=null,day=0;for(var k=0;k<8&&nx===null;k++){var dd=(wd+k)%7;(H[dd]||[]).some(function(r){if(k>0||r[0]>m){nx=r[0];day=k;return true}})}
+el.textContent=L.closed+' '+(nx===null?'':fmt(nx)+(day===0?'':day===1?' '+L.tomorrow:' '+L.days[(wd+day)%7]));el.className='status off'}
+var rows=document.querySelectorAll('[data-day]');rows.forEach(function(r){if(+r.dataset.day===wd)r.classList.add('today')});
+})();</script></body></html>
