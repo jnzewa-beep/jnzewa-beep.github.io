@@ -1,45 +1,247 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Taco Bella's · draft</title><link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@900&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;margin:0;padding:0}body{font:17px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.draft{font-size:13px}.draft a,footer a{color:inherit}.status{display:block;font-weight:700;font-size:19px}
-table{width:100%;border-collapse:collapse}td{padding:9px 0}td+td{text-align:right}tr.today td{font-weight:800}
-footer{font-size:13px;padding:10px 18px 40px}.px{padding-left:18px;padding-right:18px}
-a.tel{display:inline-block;font-size:23px;font-weight:800;color:inherit;text-underline-offset:4px}
-a.addr{display:inline-block;font-weight:600;color:inherit;text-underline-offset:4px}
-@media(min-width:640px){body{max-width:640px;margin:0 auto}}body{background:#f4f1ea;color:#161616}
-.band{background:#e8641b;color:#fff;padding:20px 18px 14px}.band h1{font-family:Chivo,sans-serif;font-weight:900;font-size:17vw;line-height:.88;letter-spacing:-.02em}
-.band p{font-weight:700;margin-top:8px;font-size:16px}
-.draft{color:#666;padding:9px 18px;border-bottom:2px solid #161616}
-.big{font-family:Chivo,sans-serif;font-weight:900;font-size:30px;padding:14px 18px 0}
-.status{padding:4px 18px 0}.contact{padding:8px 18px 16px}.contact p{margin-top:6px}
-.sheet{background:#fff;border-top:2px solid #161616;border-bottom:2px solid #161616}
-.sheet h2{font-family:Chivo,sans-serif;font-weight:900;font-size:15px;letter-spacing:.14em;padding:12px 18px 6px;border-bottom:1px solid #161616}
-.row{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid #d9d4c8;font-size:19px;font-weight:700}
-.row i{width:18px;height:18px;border:2px solid #161616;flex:none}
-.note{padding:12px 18px;color:#555;font-size:15px}
-.hours{padding:6px 18px 14px}.hours td{border-bottom:1px solid #d9d4c8}
-@media(min-width:640px){.band h1{font-size:104px}}
-.status.on,.status.off{color:inherit}</style></head><body>
-<div class="band"><h1>TACO<br>BELLA'S</h1><p>Breakfast tacos · Barbacoa · Migas</p></div>
-<div class="draft">Draft site made for Taco Bella's by Cenk Şahin. Not the official site. Like it? <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a></div>
-<div class="big">7 AM – 2 PM</div><div class="big" style="font-size:18px;padding-top:2px">Monday to Saturday</div>
-<span id="status" class="status"></span>
-<div class="contact"><a class="tel" href="tel:+15127402289">(512) 740-2289</a><p><a class="addr" href="https://www.google.com/maps/search/?api=1&query=3008+W+Slaughter+Ln%2C+Austin%2C+TX+78748">3008 W Slaughter Ln, Westgate Blvd side →</a></p></div>
-<div class="sheet"><h2>ON THE MENU</h2>
-<div class="row"><i></i>Barbacoa on corn</div><div class="row"><i></i>Breakfast burrito</div><div class="row"><i></i>Migas</div><div class="row"><i></i>Falafel sandwich</div></div>
-<p class="note">"OG of South Austin food trailers." Full menu and prices at the window.</p>
-<div class="hours"><table><tr data-day="0"><td>Monday</td><td>7 AM – 2 PM</td></tr><tr data-day="1"><td>Tuesday</td><td>7 AM – 2 PM</td></tr><tr data-day="2"><td>Wednesday</td><td>7 AM – 2 PM</td></tr><tr data-day="3"><td>Thursday</td><td>7 AM – 2 PM</td></tr><tr data-day="4"><td>Friday</td><td>7 AM – 2 PM</td></tr><tr data-day="5"><td>Saturday</td><td>7 AM – 2 PM</td></tr><tr data-day="6"><td>Sunday</td><td>Closed</td></tr></table></div>
-<p class="note">4.8 on Google, 202 reviews.</p><footer>Taco Bella's · 3008 W Slaughter Ln, Austin, TX 78748 · (512) 740-2289<br>Draft made for Taco Bella's by Cenk Şahin · <a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a>. Not the official site.</footer><script>
-(function(){var H=[[[420, 840]], [[420, 840]], [[420, 840]], [[420, 840]], [[420, 840]], [[420, 840]], []],L={"open": "Open now, until", "closed": "Opens", "tomorrow": "tomorrow", "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]};
-function now(){var s=new Date().toLocaleString('en-US',{timeZone:'America/Chicago'});return new Date(s)}
-function fmt(m){m%=1440;var h=Math.floor(m/60),mi=m%60,ap=h<12?'AM':'PM';h=h%12||12;return h+(mi?':'+(mi<10?'0':'')+mi:'')+' '+ap}
-var d=now(),wd=(d.getDay()+6)%7,m=d.getHours()*60+d.getMinutes(),open=null;
-(H[wd]||[]).forEach(function(r){if(m>=r[0]&&m<r[1])open=r[1]});
-var y=(wd+6)%7;(H[y]||[]).forEach(function(r){if(r[1]>1440&&m<r[1]-1440)open=r[1]});
-var el=document.getElementById('status');
-if(open!==null){el.textContent=L.open+' '+fmt(open);el.className='status on'}
-else{var nx=null,day=0;for(var k=0;k<8&&nx===null;k++){var dd=(wd+k)%7;(H[dd]||[]).some(function(r){if(k>0||r[0]>m){nx=r[0];day=k;return true}})}
-el.textContent=L.closed+' '+(nx===null?'':fmt(nx)+(day===0?'':day===1?' '+L.tomorrow:' '+L.days[(wd+day)%7]));el.className='status off'}
-var rows=document.querySelectorAll('[data-day]');rows.forEach(function(r){if(+r.dataset.day===wd)r.classList.add('today')});
-})();</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Taco Bella's | Breakfast Tacos & Mexican Food Trailer in South Austin</title>
+<meta name="description" content="Taco Bella's food trailer on W Slaughter Ln, South Austin. Breakfast tacos, barbacoa, migas and breakfast burritos. Open Monday to Saturday, 7 AM to 2 PM.">
+<meta property="og:title" content="Taco Bella's · South Austin food trailer">
+<meta property="og:description" content="Breakfast tacos and authentic Mexican food on W Slaughter Ln. Mon–Sat, 7 AM–2 PM.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1574782090889-7567420ce7e9?w=1200&q=70">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23e8641b'/><text x='32' y='44' font-size='34' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='white'>TB</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Taco Bella's","servesCuisine":["Mexican","Breakfast tacos"],"telephone":"+1-512-740-2289","email":"tacobellasfoodtrailer@gmail.com","priceRange":"$",
+"address":{"@type":"PostalAddress","streetAddress":"3008 W Slaughter Ln","addressLocality":"Austin","addressRegion":"TX","postalCode":"78748","addressCountry":"US"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"07:00","closes":"14:00"}],
+"sameAs":["https://www.facebook.com/tacobellas/"]}
+</script>
+<style>
+:root{--or:#e8641b;--or2:#c44f0f;--ink:#1a1a1a;--paper:#faf7f2;--line:#e7e1d6;--mute:#6a6460}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Chivo,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.5}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:16px;height:64px}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.02em;text-decoration:none;color:var(--or)}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{text-decoration:none;font-weight:700;font-size:15px}
+nav a:hover{color:var(--or)}
+.hcall{background:var(--or);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:6px;font-size:15px;white-space:nowrap}
+.mnav{display:none;gap:18px;overflow-x:auto;padding:0 20px 10px;background:#fff}
+.mnav a{white-space:nowrap;font-weight:700;font-size:14px;text-decoration:none;color:var(--mute)}
+@media(max-width:760px){nav{display:none}.hcall{margin-left:auto}.mnav{display:flex}}
+.hero{position:relative;color:#fff;min-height:78vh;display:flex;align-items:flex-end;background:#2a1b12 url('https://images.unsplash.com/photo-1574782090889-7567420ce7e9?w=1800&q=70') center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.72) 75%)}
+.hero .wrap{position:relative;padding-bottom:56px;padding-top:120px;width:100%}
+.hero .open{display:inline-block;font-weight:700;font-size:14px;background:rgba(0,0,0,.5);padding:6px 10px;border-radius:4px;margin-bottom:16px}
+.hero h1{font-weight:900;font-size:clamp(48px,9vw,96px);line-height:.95;letter-spacing:-.02em}
+.hero p.lead{font-size:clamp(18px,2.4vw,22px);max-width:34ch;margin-top:14px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px;font-size:16px}
+.btn.p{background:var(--or);color:#fff}.btn.p:hover{background:var(--or2)}
+.btn.s{background:#fff;color:var(--ink)}
+.preview{font-size:12px;opacity:.85;margin-top:22px}
+.strip{background:#fff;border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.strip .c{padding:22px 0}
+.strip .c+.c{border-left:1px solid var(--line);padding-left:24px}
+.strip small{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--mute);font-weight:700}
+.strip b{font-size:18px}
+@media(max-width:760px){.strip .wrap{grid-template-columns:1fr}.strip .c{padding:14px 0}.strip .c+.c{border-left:0;border-top:1px solid var(--line);padding-left:0}}
+section{padding:72px 0}
+@media(max-width:760px){section{padding:52px 0}}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700;color:var(--or)}
+h2{font-weight:900;font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.01em;margin:8px 0 18px}
+.about .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.about p{font-size:18px;color:#333;margin-bottom:14px}
+.about img{border-radius:8px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.facts{display:flex;gap:28px;margin-top:22px}
+.facts b{display:block;font-size:30px;font-weight:900;color:var(--or)}
+.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr;gap:28px}.about img{aspect-ratio:4/3}}
+.menu{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:10px}
+.mi{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.mi img{width:84px;height:84px;object-fit:cover;border-radius:6px;flex:none}
+.mi h3{font-size:20px;font-weight:900}
+.mi p{color:var(--mute);font-size:15px}
+.mnote{margin-top:22px;color:var(--mute);font-size:15px}
+@media(max-width:760px){.mgrid{grid-template-columns:1fr}}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:10px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+.gal img:first-child{grid-row:span 2}
+.gnote{font-size:13px;color:var(--mute);margin-top:10px}
+@media(max-width:760px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 140px 140px}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+.cater{background:var(--ink);color:#fff}
+.cater .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cater p{color:#cfcac3;font-size:17px}
+form{display:grid;gap:12px}
+label{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#cfcac3}
+input,textarea{width:100%;margin-top:4px;padding:13px 14px;border-radius:6px;border:1px solid #444;background:#262626;color:#fff;font:16px Chivo,system-ui}
+textarea{min-height:110px}
+form .btn{border:0;cursor:pointer}
+@media(max-width:760px){.cater .wrap{grid-template-columns:1fr;gap:28px}}
+.visit .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+table{width:100%;border-collapse:collapse;font-size:17px}
+td{padding:11px 0;border-bottom:1px solid var(--line)}td+td{text-align:right}
+tr.today td{font-weight:900;color:var(--or)}
+.map{border:0;width:100%;height:100%;min-height:340px;border-radius:8px}
+.addr{font-size:18px;margin:18px 0 6px}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+footer{background:#111;color:#bdb7ae;padding:44px 0 90px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer b{color:#fff;display:block;margin-bottom:8px}
+footer a{color:#fff}
+.legal{grid-column:1/-1;border-top:1px solid #2c2c2c;padding-top:18px;font-size:13px}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+.mbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:10px}
+.mbar a{flex:1;text-align:center}
+@media(max-width:760px){.mbar{display:flex}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#top">Taco Bella's</a>
+    <nav><a href="#menu">Menu</a><a href="#about">About</a><a href="#catering">Catering</a><a href="#visit">Hours & Location</a></nav>
+    <a class="hcall" href="tel:+15127402289">Call (512) 740-2289</a>
+  </div>
+  <div class="mnav"><a href="#menu">Menu</a><a href="#about">About</a><a href="#catering">Catering</a><a href="#visit">Hours & Location</a></div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <span class="open" id="status">Mon–Sat · 7 AM – 2 PM</span>
+    <h1>Taco Bella's</h1>
+    <p class="lead">OG of South Austin food trailers. Authentic Mexican food & breakfast tacos.</p>
+    <div class="ctas">
+      <a class="btn p" href="#menu">See the menu</a>
+      <a class="btn s" href="https://www.google.com/maps/dir/?api=1&destination=3008+W+Slaughter+Ln+Austin+TX+78748">Get directions</a>
+    </div>
+    <p class="preview">Website preview made by Crestive Support. Not yet the official Taco Bella's site.</p>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="c"><small>Hours</small><b>Mon–Sat, 7 AM – 2 PM</b></div>
+    <div class="c"><small>Find us</small><b>3008 W Slaughter Ln</b></div>
+    <div class="c"><small>Call ahead</small><b><a href="tel:+15127402289">(512) 740-2289</a></b></div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">About us</div>
+      <h2>Breakfast tacos on Slaughter Lane</h2>
+      <p>Taco Bella's is a food trailer on W Slaughter Ln, on the Westgate Blvd side of the street, cooking authentic Mexican food and breakfast tacos six mornings a week.</p>
+      <p>Barbacoa on corn, migas, breakfast burritos. Take them to go, or sit at the outdoor tables.</p>
+      <div class="facts">
+        <div><b>4.8★</b><span>202 Google reviews</span></div>
+        <div><b>100%</b><span>recommend on Facebook</span></div>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1632370339733-4896d407f6f9?w=900&q=70" alt="Three tacos on a plate" loading="lazy">
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="eyebrow">Menu</div>
+    <h2>What we're cooking</h2>
+    <div class="mgrid">
+      <div class="mi"><img src="https://images.unsplash.com/photo-1634582825302-a8bc2a263a9a?w=300&q=70" alt="" loading="lazy"><div><h3>Breakfast tacos</h3><p>Every morning from 7 AM</p></div></div>
+      <div class="mi"><img src="https://images.unsplash.com/photo-1632370339733-759652742546?w=300&q=70" alt="" loading="lazy"><div><h3>Barbacoa on corn</h3><p>On corn tortillas</p></div></div>
+      <div class="mi"><img src="https://images.unsplash.com/photo-1557366972-9c9f3ccc30f4?w=300&q=70" alt="" loading="lazy"><div><h3>Migas</h3><p>Eggs, tortilla strips, the works</p></div></div>
+      <div class="mi"><img src="https://images.unsplash.com/photo-1634582819714-5eb4df02c450?w=300&q=70" alt="" loading="lazy"><div><h3>Breakfast burrito</h3><p>Wrapped to go</p></div></div>
+      <div class="mi"><img src="https://images.unsplash.com/photo-1626160199683-6f9993bee037?w=300&q=70" alt="" loading="lazy"><div><h3>Falafel sandwich</h3><p>Not only tacos</p></div></div>
+    </div>
+    <p class="mnote">Full menu and prices at the trailer window. Call ahead for big orders: <a href="tel:+15127402289">(512) 740-2289</a>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Gallery</div>
+    <h2>Fresh off the griddle</h2>
+    <div class="gal">
+      <img src="https://images.unsplash.com/photo-1574782090889-7567420ce7e9?w=1000&q=70" alt="Tacos and a drink" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1632370339733-4896d407f6f9?w=600&q=70" alt="Tacos" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1634582825302-a8bc2a263a9a?w=600&q=70" alt="Tacos" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1557366972-9c9f3ccc30f4?w=600&q=70" alt="Plate of food" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1634582819714-5eb4df02c450?w=600&q=70" alt="Two tacos" loading="lazy">
+    </div>
+    <p class="gnote">Sample photos for this preview. Your own food photos go here.</p>
+  </div>
+</section>
+
+<section class="cater" id="catering">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Catering & big orders</div>
+      <h2>Feeding the office or a party?</h2>
+      <p>Send the date, how many people and what you have in mind. We'll get back to you.</p>
+      <p style="margin-top:16px">Or call <a href="tel:+15127402289">(512) 740-2289</a> · <a href="mailto:tacobellasfoodtrailer@gmail.com">tacobellasfoodtrailer@gmail.com</a></p>
+    </div>
+    <form action="mailto:tacobellasfoodtrailer@gmail.com" method="post" enctype="text/plain">
+      <div><label for="n">Name</label><input id="n" name="name" required></div>
+      <div><label for="p">Phone</label><input id="p" name="phone" type="tel"></div>
+      <div><label for="d">Date & number of people</label><input id="d" name="date_people"></div>
+      <div><label for="m">Message</label><textarea id="m" name="message"></textarea></div>
+      <button class="btn p" type="submit">Send request</button>
+    </form>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Hours & location</div>
+      <h2>Come by the trailer</h2>
+      <table>
+        <tr data-day="0"><td>Monday</td><td>7 AM – 2 PM</td></tr>
+        <tr data-day="1"><td>Tuesday</td><td>7 AM – 2 PM</td></tr>
+        <tr data-day="2"><td>Wednesday</td><td>7 AM – 2 PM</td></tr>
+        <tr data-day="3"><td>Thursday</td><td>7 AM – 2 PM</td></tr>
+        <tr data-day="4"><td>Friday</td><td>7 AM – 2 PM</td></tr>
+        <tr data-day="5"><td>Saturday</td><td>7 AM – 2 PM</td></tr>
+        <tr data-day="6"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p class="addr">3008 W Slaughter Ln, Austin, TX 78748<br><span style="color:var(--mute);font-size:15px">Westgate Blvd side of the street · outdoor seating</span></p>
+      <a class="btn p" style="margin-top:10px" href="https://www.google.com/maps/dir/?api=1&destination=3008+W+Slaughter+Ln+Austin+TX+78748">Get directions</a>
+    </div>
+    <iframe class="map" loading="lazy" title="Map to Taco Bella's" src="https://maps.google.com/maps?q=3008%20W%20Slaughter%20Ln%2C%20Austin%2C%20TX%2078748&z=15&output=embed"></iframe>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Taco Bella's</b>Authentic Mexican food & breakfast tacos.<br>3008 W Slaughter Ln, Austin, TX 78748</div>
+    <div><b>Contact</b><a href="tel:+15127402289">(512) 740-2289</a><br><a href="mailto:tacobellasfoodtrailer@gmail.com">Email us</a><br><a href="https://www.facebook.com/tacobellas/">Facebook</a></div>
+    <div><b>Hours</b>Mon–Sat 7 AM – 2 PM<br>Sunday closed</div>
+    <div class="legal">© 2026 Taco Bella's · Website preview made by Crestive Support (<a href="mailto:crestivesupport@gmail.com">crestivesupport@gmail.com</a>). Not yet the official site. Photos are samples.</div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn p" href="tel:+15127402289">Call</a><a class="btn s" style="border:1px solid var(--line)" href="https://www.google.com/maps/dir/?api=1&destination=3008+W+Slaughter+Ln+Austin+TX+78748">Directions</a></div>
+
+<script>
+(function(){
+  var d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+  var wd=(d.getDay()+6)%7, m=d.getHours()*60+d.getMinutes(), el=document.getElementById('status');
+  if(wd<6 && m>=420 && m<840){el.textContent='Open now · until 2 PM'}
+  else if(wd<6 && m<420){el.textContent='Opens today at 7 AM'}
+  else{el.textContent=(wd>=5)?'Closed · opens Monday 7 AM':'Closed · opens tomorrow 7 AM'}
+  var r=document.querySelector('[data-day="'+wd+'"]'); if(r) r.classList.add('today');
+})();
+</script>
+</body>
+</html>
