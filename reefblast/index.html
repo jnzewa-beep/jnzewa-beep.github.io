@@ -1,81 +1,152 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Reef Blast: Patlatma Oyunu – App Store'da ücretsiz</title>
-<meta name="description" content="Okyanusta 3'lü eşleştirme bulmacası. 2.500 bölüm, dev kombolar, her gün hediyeler. iPhone ve iPad için App Store'dan ücretsiz indir.">
+<title>Reef Blast: Match 3 Puzzle for iPhone</title>
+<meta name="description" content="Match 3 with a shark on your side. Blast gems to fill it up, tap it and it bites the board. Free on the App Store for iPhone.">
 <meta name="apple-itunes-app" content="app-id=6841965363">
-<meta property="og:title" content="Reef Blast: Patlatma Oyunu">
-<meta property="og:description" content="Okyanusta 3'lü eşleştirme bulmacası. App Store'dan ücretsiz indir.">
-<meta property="og:image" content="https://jnzewa-beep.github.io/reefblast/icon.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reef Blast">
+<meta property="og:description" content="Match 3 with a shark on your side. For iPhone, on the App Store.">
+<meta property="og:image" content="https://jnzewa-beep.github.io/reefblast/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://jnzewa-beep.github.io/reefblast/">
-<meta name="theme-color" content="#04163a">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#04175c">
 <link rel="icon" href="icon.jpg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>
+  (function () {
+    var q = (location.search.match(/[?&]lang=(tr|en)\b/) || [])[1];
+    var l = q || (/^tr/i.test(navigator.language || '') ? 'tr' : 'en');
+    document.documentElement.lang = l;
+    if (l === 'tr') document.title = 'Reef Blast: Patlatma Oyunu, iPhone için';
+  })();
+</script>
 <style>
-  * { box-sizing: border-box; }
-  html, body { margin: 0; }
-  body {
-    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #fff;
-    background: radial-gradient(120% 60% at 50% 0%, #0d5fa8 0%, #073574 40%, #04163a 100%) fixed #04163a;
-    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  @font-face { font-family: "Baloo 2"; font-weight: 600; font-display: swap; src: url(baloo2-600-latin-ext.woff2) format("woff2"); unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1EFF, U+20A0-20AB; }
+  @font-face { font-family: "Baloo 2"; font-weight: 600; font-display: swap; src: url(baloo2-600-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+2122; }
+  @font-face { font-family: "Baloo 2"; font-weight: 800; font-display: swap; src: url(baloo2-800-latin-ext.woff2) format("woff2"); unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1EFF, U+20A0-20AB; }
+  @font-face { font-family: "Baloo 2"; font-weight: 800; font-display: swap; src: url(baloo2-800-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+2122; }
+  :root { --derin: #04175c; --su: #4cc7de; --lac: #082a45; --kenar: 20px; }
+  * { box-sizing: border-box; margin: 0; }
+  html { -webkit-text-size-adjust: 100%; background: var(--derin); }
+  html[lang="tr"] [lang="en"], html[lang="en"] [lang="tr"] { display: none; }
+  body { font: 600 18px/1.4 "Baloo 2", system-ui, sans-serif; color: var(--lac); background: var(--su); overflow-x: hidden; }
+  img, video { display: block; }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid var(--lac); outline-offset: 4px; }
+
+  .film { position: relative; background: var(--derin); }
+  .film video { width: 100%; height: 50svh; min-height: 270px; max-height: 620px; object-fit: cover; object-position: 50% 62%; }
+  .logo { position: absolute; top: calc(env(safe-area-inset-top) + 14px); left: 50%; width: min(56vw, 34svh); height: auto; transform: translateX(-50%); }
+  .soz { padding: 20px var(--kenar) 34px; }
+  h1 { font-weight: 800; font-size: 31px; line-height: 1.08; letter-spacing: -.3px; text-wrap: balance; }
+  .soz p { margin-top: 8px; }
+  .indir { display: block; max-width: 420px; margin-top: 16px; padding: 14px 24px 18px; border: 3px solid var(--lac); border-radius: 18px;
+    background: linear-gradient(#ffc247 50%, #ffb224 50%); box-shadow: inset 0 -5px 0 #ef9410; color: var(--lac); font-weight: 800; font-size: 26px; line-height: 1.15; text-align: center; text-decoration: none; }
+  .indir:active { box-shadow: none; padding: 17px 24px 15px; }
+  .soz .kucuk { margin-top: 12px; font-size: 15px; line-height: 1.35; }
+
+  .oyna { padding: 20px var(--kenar) 8px; }
+  .oyun { width: min(76vw, 300px); height: auto; aspect-ratio: 540 / 1170; margin: 0 auto 34px; border: 4px solid var(--lac); border-radius: 34px; background: var(--lac); object-fit: cover; }
+  h2 { font-weight: 800; font-size: 25px; line-height: 1.12; text-wrap: balance; }
+  .yazi p { margin: 5px 0 26px; max-width: 34em; }
+
+  .resimler { display: grid; grid-auto-flow: column; grid-auto-columns: min(60vw, 250px); gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px var(--kenar) 14px; scroll-padding: var(--kenar); }
+  .resimler img { width: 100%; height: auto; border-radius: 20px; scroll-snap-align: start; }
+
+  .son { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; padding: 24px var(--kenar) 44px; }
+  .son img { width: 78px; height: 78px; border-radius: 18px; }
+  .son .indir { flex: 1 1 200px; margin-top: 0; }
+
+  footer { background: var(--derin); color: #d4ecff; font-size: 15px; padding: 24px var(--kenar) calc(28px + env(safe-area-inset-bottom)); }
+  footer nav { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-bottom: 10px; }
+  footer nav a { padding: 8px 0; }
+  footer a:focus-visible { outline-color: #fff; }
+
+  @media (min-width: 860px) {
+    :root { --kenar: 40px; }
+    body { font-size: 20px; }
+    .giris { display: grid; grid-template-columns: 44% 1fr; min-height: min(100svh, 960px); }
+    .film video { position: absolute; inset: 0; height: 100%; max-height: none; object-position: 50% 80%; }
+    .logo { top: 40px; width: min(30vw, 420px); }
+    .soz { align-self: center; padding: 48px 7vw; }
+    h1 { font-size: clamp(42px, 4.6vw, 68px); line-height: 1.02; letter-spacing: -1px; }
+    .soz p { margin-top: 16px; font-size: 22px; }
+    .indir { margin-top: 28px; }
+    .soz .kucuk { font-size: 17px; max-width: 26em; }
+    .oyna { display: grid; grid-template-columns: 1fr 320px; gap: 72px; align-items: center; max-width: 1120px; margin: 0 auto; padding-top: 88px; }
+    .oyun { order: 2; width: 320px; margin: 0; }
+    h2 { font-size: 34px; }
+    .yazi p { margin: 8px 0 38px; }
+    .yazi p:last-child { margin-bottom: 0; }
+    .resimler { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1120px; margin: 0 auto; padding-top: 80px; }
+    .son { max-width: 1120px; margin: 0 auto; padding-top: 56px; padding-bottom: 80px; }
+    .son .indir { flex: 0 1 340px; }
+    footer > * { max-width: 1040px; margin-left: auto; margin-right: auto; }
   }
-  main { max-width: 460px; margin: 0 auto; padding: 28px 20px 12px; text-align: center; }
-  .icon { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,.45); display: block; margin: 0 auto; }
-  h1 { font-size: 34px; line-height: 1.1; margin: 16px 0 4px; letter-spacing: -.5px; }
-  .sub { margin: 0 0 18px; color: #bfe6ff; font-size: 17px; }
-  .btn {
-    display: block; width: 100%; padding: 17px 20px; border-radius: 16px; text-decoration: none; text-align: center;
-    background: #ffd21f; color: #10203f; font-weight: 800; font-size: 20px; letter-spacing: .2px;
-    box-shadow: 0 6px 0 #c99a00, 0 14px 28px rgba(0,0,0,.35); transition: transform .08s;
-  }
-  .btn:active { transform: translateY(3px); box-shadow: 0 3px 0 #c99a00, 0 8px 18px rgba(0,0,0,.35); }
-  .btn small { display: block; font-weight: 600; font-size: 13px; opacity: .75; margin-top: 2px; }
-  .phone { margin: 26px auto 8px; width: 76%; max-width: 300px; border-radius: 30px; overflow: hidden;
-    border: 4px solid rgba(255,255,255,.85); box-shadow: 0 0 40px rgba(60,190,255,.35), 0 24px 50px rgba(0,0,0,.5); background: #0a2d6b; }
-  .phone video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
-  ul { list-style: none; padding: 0; margin: 22px 0; text-align: left; }
-  li { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
-  li b { color: #ffd21f; }
-  .note { font-size: 13px; color: #a9c7e6; margin: 14px 0 0; }
-  .android { display: none; background: rgba(255,210,31,.15); border: 1px solid rgba(255,210,31,.5); border-radius: 12px; padding: 10px 12px; font-size: 14px; margin: 0 0 14px; }
-  .android.on { display: block; }
-  footer { font-size: 13px; color: #8fb0d3; text-align: center; padding: 8px 20px 20px; }
-  footer a { color: #bfe6ff; }
-  .bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-    background: linear-gradient(180deg, rgba(4,22,58,0), rgba(4,22,58,.92) 35%); }
-  .bar .btn { max-width: 420px; margin: 0 auto; }
 </style>
 </head>
 <body>
-<main>
-  <img class="icon" src="icon.jpg" alt="Reef Blast simgesi" width="112" height="112">
-  <h1>Reef Blast</h1>
-  <p class="sub">Okyanusta 3'lü eşleştirme bulmacası</p>
-  <p class="android" id="android">Reef Blast şu an yalnızca iPhone ve iPad için App Store'da.</p>
-  <a class="btn" href="https://apps.apple.com/tr/app/id6841965363">App Store'dan Ücretsiz İndir<small>iPhone ve iPad</small></a>
-
-  <div class="phone">
-    <video src="oyun.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Reef Blast oyun görüntüsü"></video>
+<header class="giris">
+  <div class="film">
+    <video src="kopek-baligi.mp4" poster="kopek-baligi.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+    <img class="logo" src="logo.webp" alt="Reef Blast" width="720" height="388">
   </div>
-
-  <ul>
-    <li><b>2.500 bölüm</b>, her biri yeni bir bulmaca</li>
-    <li>Özel taşları birleştir, <b>dev kombolarla</b> tahtayı temizle</li>
-    <li>Pina ile <b>deniz dostlarını kurtar</b></li>
-    <li><b>Her gün hediye</b>, sandıklar ve güçlendiriciler</li>
-  </ul>
-
-  <a class="btn" href="https://apps.apple.com/tr/app/id6841965363">Hemen İndir, Oyna</a>
-  <p class="note">Ücretsiz. Reklam içerir; isteğe bağlı uygulama içi satın almalar sunar.</p>
+  <div class="soz">
+    <h1><span lang="en">Match 3 with a shark on your side</span><span lang="tr">3'lü eşleştirme, yanında bir köpek balığıyla</span></h1>
+    <p><span lang="en">Blast gems to fill it up. Tap it, and it bites the board.</span><span lang="tr">Taş patlattıkça doyar. Dokununca tahtayı ısırır.</span></p>
+    <a class="indir" href="https://apps.apple.com/app/id6841965363"><span lang="en">Download</span><span lang="tr">İndir</span></a>
+    <p class="kucuk"><span lang="en">For iPhone, on the App Store. Free, with ads and optional in-app purchases.</span><span lang="tr">iPhone için, App Store'da. Ücretsiz; reklam ve isteğe bağlı satın alma içerir.</span></p>
+  </div>
+</header>
+<main>
+  <section class="oyna">
+    <video class="oyun" src="en-oyun.mp4" poster="en-oyun.jpg" muted loop playsinline preload="none" width="540" height="1170" aria-label="Reef Blast gameplay" data-tr="Reef Blast oynanış görüntüsü"></video>
+    <div class="yazi">
+      <h2><span lang="en">Eight sharks, eight different bites</span><span lang="tr">Sekiz köpek balığı, sekiz ayrı ısırık</span></h2>
+      <p><span lang="en">The blacktip reef shark clears a row. The hammerhead bites a cross. The whale shark swallows one color. You unlock them as you play.</span><span lang="tr">Kara Uçlu Resif Köpek Balığı bir sırayı siler. Çekiç Baş artı şeklinde ısırır. Balina Köpek Balığı bir rengi yutar. Oynadıkça açılırlar.</span></p>
+      <h2><span lang="en">2,500 levels</span><span lang="tr">2.500 bölüm</span></h2>
+      <p><span lang="en">Islands, castles, rings and stairs. Jelly, ice, nets, seaweed and sea urchins get in the way.</span><span lang="tr">Adalar, kaleler, halkalar, merdivenler. Araya jöle, buz, ağ, yosun ve deniz kestanesi giriyor.</span></p>
+      <h2><span lang="en">No account needed</span><span lang="tr">Hesap gerekmez</span></h2>
+      <p><span lang="en">Open it and play, in 14 languages.</span><span lang="tr">Aç ve oyna. Oyun 14 dilde.</span></p>
+    </div>
+  </section>
+  <section class="resimler" tabindex="0" aria-label="Reef Blast">
+    <img src="en-01-blast.jpg" alt="Gems exploding on the board" data-tr="Tahtada patlayan taşlar" width="620" height="1347" loading="lazy">
+    <img src="en-02-shark.jpg" alt="The shark biting the board" data-tr="Tahtayı ısıran köpek balığı" width="620" height="1347" loading="lazy">
+    <img src="en-04-sharks.jpg" alt="The shark species" data-tr="Köpek balığı türleri" width="620" height="1347" loading="lazy">
+    <img src="en-05-worlds.jpg" alt="Boards from different regions" data-tr="Farklı bölgelerden tahtalar" width="620" height="1347" loading="lazy">
+  </section>
+  <section class="son">
+    <img src="icon.jpg" alt="" width="78" height="78" loading="lazy">
+    <a class="indir" href="https://apps.apple.com/app/id6841965363"><span lang="en">Download</span><span lang="tr">İndir</span></a>
+  </section>
 </main>
 <footer>
-  Dev Game · <a href="../privacy/">Gizlilik</a> · <a href="../support/">Destek</a>
+  <nav>
+    <a href="../privacy/"><span lang="en">Privacy</span><span lang="tr">Gizlilik</span></a>
+    <a href="../support/"><span lang="en">Support</span><span lang="tr">Destek</span></a>
+    <a lang="en" hreflang="tr" href="?lang=tr">Türkçe</a><a lang="tr" hreflang="en" href="?lang=en">English</a>
+  </nav>
+  <p>Dev Game</p>
+  <p><span lang="en">Shark footage: Alvin David, Pexels</span><span lang="tr">Köpek balığı görüntüsü: Alvin David, Pexels</span></p>
 </footer>
-<div class="bar"><a class="btn" href="https://apps.apple.com/tr/app/id6841965363">App Store'dan Ücretsiz İndir</a></div>
 <script>
-  if (/android/i.test(navigator.userAgent)) document.getElementById('android').classList.add('on');
+  if (document.documentElement.lang === 'tr') document.querySelectorAll('[data-tr]').forEach(function (e) {
+    e.src = e.getAttribute('src').replace(/^en-/, 'tr-');
+    if (e.poster) e.poster = e.getAttribute('poster').replace(/^en-/, 'tr-');
+    e.setAttribute(e.alt === undefined ? 'aria-label' : 'alt', e.dataset.tr);
+  });
+  var az = matchMedia('(prefers-reduced-motion: reduce)').matches, oyun = document.querySelector('.oyun');
+  if (az) { document.querySelector('.film video').pause(); document.querySelector('.film video').removeAttribute('autoplay'); oyun.controls = true; }
+  else if ('IntersectionObserver' in window) new IntersectionObserver(function (k) {
+    k.forEach(function (x) { if (x.isIntersecting) { var p = oyun.play(); if (p) p.catch(function () { oyun.controls = true; }); } else oyun.pause(); });
+  }, { threshold: .25 }).observe(oyun);
+  else oyun.controls = true;
 </script>
 </body>
 </html>
